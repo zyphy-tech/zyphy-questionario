@@ -141,7 +141,7 @@ Notas para quem aplica o texto:
 - **Título:** O PDF da {empresa} está pronto.
 - **Corpo:** Confira se está tudo certo e mande pra gente pelo WhatsApp. Logo, fotos e manual de marca vão na mesma conversa.
 - **CTA:** Enviar pra Zyphy
-- **Destino do CTA:** WhatsApp da Zyphy, +55 11 92450-7188 [F35].
+- **Destino do CTA:** WhatsApp da Zyphy, +55 11 94298-8665 [F35].
 - **Secundário:** Baixar
 - **Link:** Voltar e editar respostas
 - **Link 2 (microcopy criado pelo design, 20/10/2026):** Apagar minhas respostas deste navegador
@@ -156,7 +156,7 @@ Notas para quem aplica o texto:
 
 - **Compartilhar no celular (título):** Questionário — {empresa}
 - **Compartilhar no celular (texto):** Oi, Zyphy. Aqui está o questionário da {empresa} em PDF.
-- **Fallback wa.me (destino):** https://wa.me/5511924507188?text={texto pronto com encodeURIComponent} [F35]
+- **Fallback wa.me (destino):** https://wa.me/5511942988665?text={texto pronto com encodeURIComponent} [F35]
 - **Fallback wa.me (texto pronto):** Oi, Zyphy. Respondi o questionário da {empresa}. O PDF baixou aqui e vou anexar nesta conversa.
 
 ## 11. PDF
@@ -191,8 +191,8 @@ Notas para quem aplica o texto:
 ## 13. Rodapé
 
 - **Link 1:** Política de privacidade da Zyphy → https://www.zyphy.com.br/privacidade/
-- **Link 2:** WhatsApp da Zyphy: +55 11 92450-7188 [F35]
-- **Destino do link 2:** https://wa.me/5511924507188, sem texto pronto [F35].
+- **Link 2:** WhatsApp da Zyphy: +55 11 94298-8665 [F35]
+- **Destino do link 2:** https://wa.me/5511942988665, sem texto pronto [F35].
 - **Texto para leitor de tela (links 1 e 2, logo após o texto visível, com o espaço inicial):** " (abre em nova aba)"
 - **Texto acessível do link 2:** sem aria-label; o texto visível já diz o canal, de quem é e o número. O aviso de nova aba é o mesmo do link da política.
 

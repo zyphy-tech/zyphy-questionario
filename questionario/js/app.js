@@ -10,7 +10,7 @@
   'use strict';
 
   var STORAGE_KEY = 'zyphy-questionario-v1';
-  var WA_URL = 'https://wa.me/5511924507188';            // F35, copy.md §10
+  var WA_URL = 'https://wa.me/5511942988665';            // F35, copy.md §10
   var SAVE_DELAY = 400;                                    // ms entre a digitação e o salvamento
   var PDF_SCRIPTS = ['vendor/pdf-lib/pdf-lib.min.js', 'vendor/fontkit/fontkit.umd.min.js', 'js/pdf.js'];
 

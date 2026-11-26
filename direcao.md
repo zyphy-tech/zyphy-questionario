@@ -334,7 +334,7 @@ exceção no `qa/config.json`. É o `.footer-links` do site reduzido
 - **Conteúdo, nesta ordem:**
   1. "Política de privacidade da Zyphy" → https://www.zyphy.com.br/privacidade/
      (mesmo texto do link da placa, `copy.md` §1).
-  2. O WhatsApp da Zyphy → `https://wa.me/5511924507188`, sem texto pronto
+  2. O WhatsApp da Zyphy → `https://wa.me/5511942988665`, sem texto pronto
      [F35]. O rótulo é o "rótulo do link do WhatsApp no rodapé (`copy.md` §13)";
      traz o número, então é copy, não microcopy do design.
 - **Por que o link da política aparece duas vezes:** o da placa fica junto do
